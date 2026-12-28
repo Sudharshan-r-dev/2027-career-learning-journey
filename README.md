@@ -140,7 +140,7 @@ All financial and algorithmic trading projects in this repository are developed 
 
 **Sudharshan R**
 
-Computer Science and Engineering Student
+Computer Science and Engineering Student.
 
 ---
 
