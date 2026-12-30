@@ -1,0 +1,19 @@
+class TemperatureAgent:
+    def observe(self, temperature):
+        return temperature
+    def decide(self, temperature):
+        if temperature>30:
+            return "AC ON"
+        elif  temperature<20:
+            return "HEATER ON"
+        else:
+            return "NORMAL"
+    def act(self,decison):
+        print(decison)
+agent=TemperatureAgent()
+temperatures = [35, 25, 15, 30, 20]
+for  tem in temperatures:
+    observed=agent.observe(tem)
+    decision=agent.decide(observed)
+    agent.act(decision)
+    
