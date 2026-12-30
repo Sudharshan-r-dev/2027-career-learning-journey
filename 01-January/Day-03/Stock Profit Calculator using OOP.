@@ -1,0 +1,18 @@
+class Stock:
+    def __init__(self,name,buy_price,current_price):
+        self.name=name
+        self.buy_price=buy_price
+        self.current_price=current_price
+    def calculate_profit(self):
+        return self.current_price - self.buy_price
+    def calculate_return(self):
+        profit=self.calculate_profit()
+        return (profit / self.buy_price) * 100
+    def display(self):
+        print("Stock Name:",self.name)
+        print("Profit:",self.calculate_profit())
+        print("Return:",self.calculate_return(),"%")
+stock1 = Stock("TCS", 200, 250)
+stock2 = Stock("INFY", 300, 270)
+stock1.display()
+stock2.display()
