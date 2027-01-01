@@ -1,0 +1,32 @@
+
+class RobotAgent:
+    def __init__(self, position, goal):
+        self.position = position
+        self.goal = goal
+
+    def observe(self):
+        return self.position
+
+    def decide(self, current_position):
+        if current_position >= self.goal:
+            return "GOAL REACHED"
+        else:
+            return "MOVE FORWARD"
+
+    def act(self, decision):
+        if decision == "MOVE FORWARD":
+            self.position += 2
+            print("POSITION:", self.position)
+        else:
+            print("GOAL REACHED")
+
+
+agent = RobotAgent(0, 10)
+
+while True:
+    observed = agent.observe()
+    decision = agent.decide(observed)
+    agent.act(decision)
+
+    if decision == "GOAL REACHED":
+        break
